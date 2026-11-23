@@ -1,3 +1,6 @@
+> [!NOTE]
+> This guide assumes a completely fresh Audica Install. If you already have a modded Audica install, please check the [Other Mods](https://github.com/Alternity156/AudicaExScoring/wiki/Other-Mods) page for more details regarding mod compatibility.
+
 # Setting up MelonLoader
 1. Download the Automated Installer at https://melonwiki.xyz/#/
 2. Run the Automated Installer, selecting Audica and Version 0.5.x of Melon Loader
