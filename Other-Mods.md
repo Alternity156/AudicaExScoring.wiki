@@ -23,3 +23,6 @@ The mods in this list can be loaded alongside AudicaEX for additional functional
 - SongDataLoader (Required to load album art)
 - SongRequest and TwitchConnectorMod (Both required to take song requests from Twitch chat)
 - AuthorableModifiers (Adds VFX and other modifiers to supported charts)
+
+> [!NOTE]
+> Mods not in either of these lists will likely work but is not guaranteed.
