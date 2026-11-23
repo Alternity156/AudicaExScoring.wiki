@@ -4,7 +4,18 @@ The left panel contains the play history panel and the Maudica notification if t
 
 ## Song List Panel
 
-The song list has been completely revamped. All the options for this mod are at the top of the song list (Options button). The song list has several hard coded folders such as the Playlist system (same support as the old playlist system from SongBrowser), Maudica folder for browsing online catalog from the latest releases, a search result folder used with the search bar at the top (this search bar will search local and maudica songs), a song request folder that contains all your twitch chat song requests, an Audica folder and an Audica DLC folder, which contains all official songs, an Unsorted folder which contains all your songs that aren't in folders. This new song list supports folders which are created when you create folders in the "songs" folder, similar to Clone Hero, Stepmania and various other rhythm games. The list sorting options are fully supported with the folder system, for example listing songs alphabetically will create folder for each letter, etc. When EX scoring is turned on, the high score related sorting will be using the EX grading system instead.
+The song list has been completely revamped. All the options for this mod are at the top of the song list (Options button).
+
+The song list has several hard coded folders such as:
+- Playlist system (same support as the old playlist system from SongBrowser)
+- Maudica folder for browsing online catalog from the latest releases
+- Search result folder used with the search bar at the top (this search bar will search local and maudica songs)
+- Song request folder that contains all your Twitch chat song requests
+- Audica folder which contains all base game songs
+- Audica DLC folder which contains all DLC songs
+- Unsorted folder which contains all your songs that aren't in folders
+
+This new song list supports folders which are created when you create folders in the "songs" folder, similar to Clone Hero, Stepmania and various other rhythm games. The list sorting options are fully supported with the folder system, for example listing songs alphabetically will create folder for each letter, etc. When EX scoring is turned on, the high score related sorting will be using the EX grading system instead.
 
 ## Launch Panel
 
