@@ -39,7 +39,7 @@ Chain tracing is based on how accurately you trace the chain. The number is a va
 Melees are simply a hit or a miss. They do not score based on velocity. The only requirement is hitting the melee hard enough for the game to count the hit.
 
 ## Sustains
-Sustains add 1 point is is added if you successfully hold. If not, no points are awarded for holding.
+Sustains add 1 point is added if you successfully hold. If not, no points are awarded for holding.
 
 # Grading System
 
