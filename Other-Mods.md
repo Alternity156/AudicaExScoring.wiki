@@ -16,6 +16,8 @@
 - Grind-Mode
 - ColoredChains
 - AutoRecenterDisabler
+- FollowCamera
+- CustomCampaigns
 
 # Supported Mods
 The mods in this list can be loaded alongside AudicaEX for additional functionality.
