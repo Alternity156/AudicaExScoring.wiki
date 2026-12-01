@@ -18,6 +18,7 @@
 - AutoRecenterDisabler
 - FollowCamera
 - CustomCampaigns
+- ScoreOverlay
 
 # Supported Mods
 The mods in this list can be loaded alongside AudicaEX for additional functionality.
